@@ -48,6 +48,32 @@ IP's that tried to login different accounts but failed <br/>
 <br />
 
 
+<p align="center">
+Ingesting another logs but with actual IP's that are traceble (not a private local network address) <br/>
+<img src="https://i.imgur.com/0fpwShm.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<img src="https://i.imgur.com/CdHeaqi.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+
+<p align="center">
+Detecting failed login attempts again but with "iplocation" and "geostats" command to have a clear visualization and put it on REPORT<br/>
+<img src="https://i.imgur.com/7K5LZCR.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+
+<p align="center">
+I built a real-time threat intelligence dashboard that visualizes the geographic origin of cyber attacks over time<br/>
+<img src="https://i.imgur.com/XCCWBCI.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+
+<p align="center">
+This dashboard shows the geographic breakdown of failed login attempts. The larger the slice of the pie, the more attack traffic we're seeing from that country.<br/>
+<img src="https://i.imgur.com/Xry0J4C.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+
+<p align="center">
+I built a Splunk security dashboard that visualizes failed login attempts by geographic origin. The dashboard features a pie chart of top attacking countries and a time-series line chart tracking attack volume per country over a 24-hour period. This enables rapid identification of threat sources and anomalous activity patterns<br/>
+<img src="https://i.imgur.com/FTTc1Sc.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
 
 <!--
  ```diff
