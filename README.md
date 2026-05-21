@@ -1,6 +1,4 @@
 # Introduction-To-Splunk-Lab
-<img width="1216" height="713" alt="image" src="https://github.com/user-attachments/assets/a7fde183-d8a9-47b1-acc4-c0a6d7333e26" /><h1>Introduction to Splunk – Searching, SPL, Threat Detection & Dashboarding</h1>
-
 <h2>Description</h2>
 Searching & SPL (Search Processing Language) – from basic keyword searches to transforming commands (stats, sort, where, iplocation, and geostats).
 
